@@ -70,6 +70,12 @@ Version      : 1.0
         $(".body-overlay").removeClass("opened");
     });
 
+    // Close the mobile menu after choosing a link
+    $(".mobile-menu").on("click", "a", function() {
+        $(".sidebar__area").removeClass("sidebar-opened");
+        $(".body-overlay").removeClass("opened");
+    });
+
     $(".body-overlay").on("click", function() {
         $(".sidebar__area").removeClass("sidebar-opened");
         $(".body-overlay").removeClass("opened");
@@ -259,21 +265,32 @@ Version      : 1.0
 
 
     // ## Project Filter
-    $(".project-filter li").on('click', function() {
-        $(".project-filter li").removeClass("current");
-        $(this).addClass("current");
-
-        var selector = $(this).attr('data-filter');
-        $('.project-masonry-active').imagesLoaded(function() {
-            $(".project-masonry-active").isotope({
-                itemSelector: '.item',
-                filter: selector,
-                masonry: {
-                    columnWidth: '.item'
-                }
-            });
+    $('.project-masonry-active').imagesLoaded(function() {
+        var $grid = $(".project-masonry-active").isotope({
+            itemSelector: '.item',
+            percentPosition: true,
+            masonry: {
+                columnWidth: '.grid-sizer'
+            }
         });
 
+        $(".project-filter li").on('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                $(this).trigger('click');
+            }
+        });
+
+        $(".project-filter li").on('click', function() {
+            $(".project-filter li").attr('aria-pressed', 'false');
+            $(this).attr('aria-pressed', 'true');
+            $(".project-filter li").removeClass("current");
+            $(this).addClass("current");
+            var selector = $(this).attr('data-filter');
+            $grid.isotope({
+                filter: selector
+            });
+        });
     });
 
 
@@ -305,7 +322,7 @@ Version      : 1.0
 
     // Function for email address validation
     function isValidEmail(emailAddress) {
-        var pattern = new RegExp(/^(("[\w-\s]+")|([\w-]+(?:\.[\w-]+)*)|("[\w-\s]+")([\w-]+(?:\.[\w-]+)*))(@((?:[\w-]+\.)*\w[\w-]{0,66})\.([a-z]{2,6}(?:\.[a-z]{2})?)$)|(@\[?((25[0-5]\.|2[0-4][0-9]\.|1[0-9]{2}\.|[0-9]{1,2}\.))((25[0-5]|2[0-4][0-9]|1[0-9]{2}|[0-9]{1,2})\.){2}(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[0-9]{1,2})\]?$)/i);
+        var pattern = new RegExp(/^(("[\w-\s]+")|([\w-]+(?:\.[\w-]+)*)|("[\w-\s]+")([\w-]+(?:\.[\w-]+)*))(@((?:[\w-]+\.)*\w[\w-]{0,66})\.([a-z]{2,24}(?:\.[a-z]{2})?)$)|(@\[?((25[0-5]\.|2[0-4][0-9]\.|1[0-9]{2}\.|[0-9]{1,2}\.))((25[0-5]|2[0-4][0-9]|1[0-9]{2}|[0-9]{1,2})\.){2}(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[0-9]{1,2})\]?$)/i);
 
         return pattern.test(emailAddress);
 
@@ -320,21 +337,47 @@ Version      : 1.0
             _captcha: false // Disable reCAPTCHA screen for AJAX
         };
 
-        if (isValidEmail(data['email']) && (data['message'].length > 1) && (data['name'].length > 1) && (data['subject'].length > 1)) {
-            $.ajax({
-                type: "POST",
-                url: "https://formsubmit.co/ajax/mouryakotha@gmail.com",
-                dataType: "json",
-                data: data,
-                success: function() {
-                    $('#contactForm .input-success').delay(500).fadeIn(1000);
-                    $('#contactForm .input-error').fadeOut(500);
-                }
-            });
-        } else {
-            $('#contactForm .input-error').delay(500).fadeIn(1000);
-            $('#contactForm .input-success').fadeOut(500);
+        var $form = $(this),
+            $btn = $form.find('button[type="submit"]'),
+            $ok = $form.find('.input-success'),
+            $err = $form.find('.input-error');
+
+        function showError(text) {
+            $ok.hide();
+            $err.text(text).stop(true, true).fadeIn(300);
         }
+
+        if ($btn.prop('disabled')) return false;
+        $.each(data, function(key, value) {
+            if (typeof value === 'string') data[key] = $.trim(value);
+        });
+
+        if (!(data.name.length > 1 && data.subject.length > 1 && data.message.length > 1 && isValidEmail(data.email))) {
+            showError('Please complete every field and enter a valid email address.');
+            return false;
+        }
+
+        $btn.prop('disabled', true);
+        $ok.add($err).hide();
+        $.ajax({
+            type: "POST",
+            url: "https://formsubmit.co/ajax/mouryakotha@gmail.com",
+            dataType: "json",
+            data: data,
+            timeout: 15000
+        }).done(function(res) {
+            // FormSubmit can answer with success "false" (e.g. form not yet activated)
+            if (res && String(res.success) === 'true') {
+                $form[0].reset();
+                $ok.fadeIn(300);
+            } else {
+                showError('Sorry, your message could not be sent. Please email mouryakotha@gmail.com.');
+            }
+        }).fail(function() {
+            showError('Sorry, your message could not be sent. Please email mouryakotha@gmail.com.');
+        }).always(function() {
+            $btn.prop('disabled', false);
+        });
 
         return false;
     });
@@ -381,7 +424,7 @@ Version      : 1.0
         const flat = "M0 2S175 1 500 1s500 1 500 1V0H0Z";
 
         tl.to(".preloader-heading .load-text , .preloader-heading .cont", {
-            delay: 1.5,
+            delay: 0.2,
             y: -100,
             opacity: 0,
         });
@@ -431,9 +474,11 @@ Version      : 1.0
             cursorBall.classList.add('hovered');
             gsap.to(cursorBall, {
                 duration: 0.3,
-                scale: 2, // Increase scale
-                opacity: 0, // Set opacity to 0
-                ease: 0.1
+                scale: 3, 
+                opacity: 0.3, 
+                border: "1px solid #F4F3ED",
+                backgroundColor: "transparent",
+                ease: "power2.out"
             });
         });
 
@@ -442,14 +487,54 @@ Version      : 1.0
             cursorBall.classList.remove('hovered');
             gsap.to(cursorBall, {
                 duration: 0.3,
-                scale: 1, // Restore scale to normal
-                opacity: 1, // Restore opacity
+                scale: 1, 
+                opacity: 1, 
+                border: "none",
+                backgroundColor: "#fff",
                 ease: 'power2.out'
             });
         });
     });
-
-
-
+    // --- Typewriter Effect ---
+    const phrases = ["Software Engineer.", "Java Developer.", "Full Stack Developer.", "GDG On Campus Lead."];
+    let currentPhrase = 0;
+    let currentChar = 0;
+    let isDeleting = false;
+    const typewriterEl = document.getElementById("typewriter");
+    const cursorEl = document.getElementById("cursor");
+    
+    function type() {
+        if(!typewriterEl) return;
+        const fullTxt = phrases[currentPhrase];
+        
+        if (isDeleting) {
+            typewriterEl.innerText = fullTxt.substring(0, currentChar - 1);
+            currentChar--;
+        } else {
+            typewriterEl.innerText = fullTxt.substring(0, currentChar + 1);
+            currentChar++;
+        }
+        
+        let typeSpeed = 100;
+        if (isDeleting) typeSpeed /= 2;
+        
+        if (!isDeleting && currentChar === fullTxt.length) {
+            typeSpeed = 2000;
+            isDeleting = true;
+        } else if (isDeleting && currentChar === 0) {
+            isDeleting = false;
+            currentPhrase = (currentPhrase + 1) % phrases.length;
+            typeSpeed = 500;
+        }
+        
+        setTimeout(type, typeSpeed);
+    }
+    
+    if(typewriterEl) {
+        setTimeout(type, 1000);
+        setInterval(() => {
+            cursorEl.style.opacity = cursorEl.style.opacity === '0' ? '1' : '0';
+        }, 500);
+    }
 
 })(jQuery); // End jQuery

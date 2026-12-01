@@ -6,12 +6,16 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="My Portfolio Website">
+    <meta name="description" content="Mourya Kotha, Computer Science (AI) undergraduate and GDG On Campus Lead, focused on Java, backend and full stack development.">
     <meta name="keywords" content="">
     <meta name="author" content="Mourya Kotha">
     <!-- PAGE TITLE -->
-    <title>Mourya Kotha</title>
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.png">
+    <title>Mourya Kotha | Java Developer | Software Engineer</title>
+    <meta property="og:title" content="Mourya Kotha | Java Developer | Software Engineer" />
+    <meta property="og:description" content="Mourya Kotha, Computer Science (AI) undergraduate and GDG On Campus Lead, focused on Java, backend and full stack development." />
+    <meta property="og:image" content="https://mourya-s-portfolio.vercel.app/assets/images/about/portrait.jpg" />
+    <meta property="og:url" content="https://mourya-s-portfolio.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <!-- ALL GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,6 +53,14 @@
 </head>
 
 <body>
+    <!-- STICKY SOCIALS -->
+    <div class="sticky-socials">
+        <ul>
+            <li><a href="https://www.linkedin.com/in/sri-venkata-mallik-sri-mourya-kotha-088739313/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a></li>
+            <li><a href="https://github.com/MouryaKotha" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-line"></i></a></li>
+            <li><a href="mailto:mouryakotha@gmail.com" aria-label="Email"><i class="ri-mail-line"></i></a></li>
+        </ul>
+    </div>
     <!-- START PRELOADER AREA-->
     <div class="preloader">
         <svg viewbox="0 0 1000 1000" preserveaspectratio="none">
@@ -101,13 +113,10 @@
                                     <ul>
                                         <li style="color: black;">If it was easy, everyone would be doing it?</li>
                                         <li><a href="about.html" class="linkstyle">about</a></li>
-                                        <!-- <li><a href="service.html" class="linkstyle">services</a></li> -->
-                                        <!-- <li class="has-dropdown"><a href="projects.html" class="linkstyle">projects</a>
-                                            <ul class="sub-menu">
-                                                <li><a href="projects.html">Major Projects</a></li>
-                                                <li><a href="single-project.html">Capstone Projects</a></li>
-                                            </ul>
-                                        </li> -->
+                                        <li><a href="#services" class="linkstyle scroll-link">what i do</a></li>
+                                        <li><a href="#skills" class="linkstyle scroll-link">skills</a></li>
+                                        <li><a href="#projects" class="linkstyle scroll-link">projects</a></li>
+                                        <li><a href="#contact" class="linkstyle scroll-link">contact</a></li>
                                         <!-- <li><a href="blog.html" class="linkstyle">Projects</a></li> -->
                                         <!-- <li><a href="contact.html" class="linkstyle">Contact</a></li> -->
                                     </ul>
@@ -167,8 +176,8 @@
                                     <img class="img-fluid" src="assets/images/avatar/03.jpg" alt="client">
                                 </li>
                             </ul> -->
-                            <div class="reviews">35+ <span>Real World Projects</span>
-                                <p>Hands-on experience delivering real-world AI, ML, and Web Dev.</p>
+                            <div class="reviews">GDG Lead <span>Pragati Engineering College</span>
+                                <p>Seeking 2027 software engineering and Java backend internships.</p>
                             </div>
                         </div>
                     </div>
@@ -176,17 +185,18 @@
                 </div>
                 <div class="col-lg-6">
                     <div class="hero-image">
-                        <img src="assets/images/about/mouryaaa.jpeg" alt="">
+                        <img src="assets/images/about/portrait.jpg" alt="Portrait of Mourya Kotha, Computer Science (AI) student">
                     </div>
                     <!-- / END HERO DESIGN AREA -->
                 </div>
                 <div class="col-lg-3 pt-30">
                     <div class="hero-content wow fadeInUp delay-0-4s">
-                        <p>Hi, I’m Mourya Kotha, a passionate Full-Stack & AI/ML Developer dedicated to building
-                            scalable web platforms and intelligent IoT systems.</p>
+                        <p style="min-height: 120px;">Hi, I’m Mourya Kotha, a <br/>
+                            <span id="typewriter" style="color: var(--main-color); font-weight: bold; font-size: 1.2em;"></span><span id="cursor" style="font-weight: bold; opacity: 1; transition: opacity 0.1s;">|</span><br/>
+                            Computer Science (AI) undergraduate focused on Java, backend and full stack development.</p>
                         <a class="theme-btn"
-                            href="https://drive.google.com/file/d/1Po1Qov4XcojxUJwquCTanuCujgATgPGJ/view?usp=drive_link"
-                            target="_blank">RESUME</a>
+                            href="assets/resume/Mourya_Kotha_Resume.pdf" download="Mourya_Kotha_Resume.pdf"
+                            target="_blank">RESUME <i class="ri-download-line"></i></a>
                     </div>
                     <!-- / END HERO DESIGN AREA -->
                 </div>
@@ -195,60 +205,36 @@
     </section>
     <!-- / END HEADER DESIGN AREA -->
     <!-- START COMPANY DESIGN AREA -->
-    <div class="company-design-area">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <h2>Company I Worked With</h2>
-                    <div class="company-list">
-                        <div class="scroller" data-direction="left" data-speed="slow">
-                            <div class="scroller__inner">
-                                <img src="assets/images/client-logos/partner1.png" alt="Company" />
-                                <img src="assets/images/client-logos/partner1.png" alt="Company" />
-                                <img src="assets/images/client-logos/partner1.png" alt="Company" />
-                                <img src="assets/images/client-logos/partner1.png" alt="Company" />
-                                <img src="assets/images/client-logos/partner1.png" alt="Company" />
-                                <img src="assets/images/client-logos/partner1.png" alt="Company" />
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- // END COMPANY DESIGN AREA -->
     <!-- START ABOUT DESIGN AREA -->
     <section id="about" class="about-area">
         <div class="container">
             <div class="row">
-                <!-- START ABOUT TEXT DESIGN AREA -->
                 <div class="col-lg-3 col-sm-3">
                     <h2 class="about-pre-title">About Me</h2>
                 </div>
                 <div class="col-lg-9 col-sm-9">
                     <div class="about-content-part wow fadeInUp delay-0-2s">
-                        <p>I’m Mourya Kotha, a tech enthusiast and Computer Science Engineer passionate about building
-                            intelligent and interactive systems. With a strong foundation in Full-Stack development,
-                            AI/ML, and IoT, I craft impactful digital solutions that scale seamlessly.</p>
+                        <p>I’m a Computer Science (AI) undergraduate at Pragati Engineering College, focused on Java and
+                            backend development, with full stack and IoT projects alongside. I’m the GDG On Campus Lead at
+                            my college, appointed by the faculty, and I’m looking for 2027 software engineering internships.</p>
                     </div>
                     <!-- START COUNTER DESIGN AREA -->
                     <div class="hero-counter-area d-flex justify-content-between wow fadeInUp delay-0-4s">
                         <div class="counter-item counter-text-wrap">
-                            <span class="count-text plus" data-speed="3000" data-stop="4">0</span>
-                            <span class="counter-title">Projects</span>
+                            <span class="count-text">2028</span>
+                            <span class="counter-title">Expected graduation</span>
                         </div>
                         <div class="counter-item counter-text-wrap">
-                            <span class="count-text plus" data-speed="3000" data-stop="3">0</span>
-                            <span class="counter-title">Certifications</span>
+                            <span class="count-text">8.4</span>
+                            <span class="counter-title">Current CGPA</span>
                         </div>
                         <div class="counter-item counter-text-wrap">
-                            <span class="count-text plus" data-speed="3000" data-stop="85">0</span>
-                            <span class="counter-title">CGPA (8.5)</span>
+                            <span class="count-text">1st</span>
+                            <span class="counter-title">TRI-MOBILITY 2026</span>
                         </div>
                     </div>
                     <!-- / END COUNTER DESIGN AREA -->
                 </div>
-                <!-- / END ABOUT TEXT DESIGN AREA -->
             </div>
         </div>
     </section>
@@ -259,204 +245,302 @@
             <div class="row">
                 <div class="col-xl-12 col-lg-12">
                     <div class="section-title section-black-title wow fadeInUp delay-0-2s">
-                        <h2>Services</h2>
+                        <h2>What I Do</h2>
                     </div>
                 </div>
             </div>
             <div class="row">
-                <!-- START SINGLE SERVICE DESIGN AREA -->
                 <div class="col-lg-8 col-md-7">
                     <div class="service-item wow fadeInUp delay-0-2s">
                         <i class="ri-arrow-right-up-line"></i>
                         <h5>01</h5>
-                        <h4>AI/ML Developer</h4>
-                        <p>Building intelligent models that analyze data, make predictions, and automate decision-making
-                            to solve complex real-world challenges.</p>
+                        <h4>Java &amp; Backend Development</h4>
+                        <p>Object-oriented Java, data structures and algorithms, and REST backend services. Spring Boot is
+                            at a basic level and I am deepening it.</p>
                     </div>
                 </div>
-                <!-- / END SINGLE SERVICE DESIGN AREA -->
-                <!-- START SINGLE SERVICE DESIGN AREA -->
                 <div class="col-lg-4 col-md-5">
                     <div class="service-item wow fadeInUp delay-0-6s">
                         <i class="ri-arrow-right-up-line"></i>
                         <h5>02</h5>
-                        <h4>Frontend Developer</h4>
-                        <p>Creating responsive, accessible, and dynamic user interfaces using React.js and Tailwind CSS
-                            to elevate user experience.</p>
+                        <h4>Full Stack Development</h4>
+                        <p>JavaScript, Node.js, Express and MongoDB on the back end, with React.js and Tailwind CSS on the front end.</p>
                     </div>
                 </div>
-                <!-- / END SINGLE SERVICE DESIGN AREA -->
-                <!-- START SINGLE SERVICE DESIGN AREA -->
-                <div class="col-lg-8 col-md-7">
+                <div class="col-lg-12 col-md-12">
                     <div class="service-item wow fadeInUp delay-0-8s">
                         <i class="ri-arrow-right-up-line"></i>
                         <h5>03</h5>
-                        <h4>IoT & Hardware</h4>
-                        <p>Developing embedded systems and gamified IoT solutions to bridge the gap between hardware
-                            sensors and cloud platforms.</p>
+                        <h4>AI &amp; IoT</h4>
+                        <p>Integrating the Gemini API into web applications, and building ESP32-based IoT systems that connect sensors to a web dashboard.</p>
                     </div>
                 </div>
-                <!-- / END SINGLE SERVICE DESIGN AREA -->
             </div>
         </div>
     </section>
     <!-- / END SERVICE DESIGN AREA -->
+
+    <!-- START SKILLS DESIGN AREA -->
+    <section id="skills" class="services-area" style="padding-top: 50px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="section-title section-black-title wow fadeInUp delay-0-2s">
+                        <h2>Technical Skills</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-2s">
+                        <h4>Languages</h4>
+                        <p><strong>Java (strong)</strong>, Python, JavaScript (ES6+), C, C++, SQL, HTML5, CSS3</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-4s">
+                        <h4>Backend</h4>
+                        <p>Java, <strong>Spring Boot (basic)</strong>, Node.js, Express.js, REST APIs, JWT authentication, Socket.IO</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-6s">
+                        <h4>Frontend</h4>
+                        <p>React.js, Tailwind CSS, responsive design, accessible HTML</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-8s">
+                        <h4>Databases</h4>
+                        <p>MongoDB (Mongoose), MySQL</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-1-0s">
+                        <h4>AI &amp; IoT</h4>
+                        <p>Gemini API, LLM prompt design, ESP32, soil-moisture and DHT11 sensors</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-1-0s">
+                        <h4>Tools &amp; Core CS</h4>
+                        <p>Git, GitHub, Postman, VS Code, Vercel. Data structures &amp; algorithms, object-oriented programming</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- / END SKILLS DESIGN AREA -->
+
+    <!-- START EXPERIENCE & LEADERSHIP DESIGN AREA -->
+    <section id="experience" class="services-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="section-title section-black-title wow fadeInUp delay-0-2s">
+                        <h2>Experience &amp; Leadership</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-2s">
+                        <h5>Feb 2025 – Mar 2025 · Virtual internship</h5>
+                        <h4>Full-Stack Developer Intern</h4>
+                        <p>AICTE · EduSkills Foundation (virtual internship / job simulation). Built full-stack modules using
+                            Spring Boot REST APIs and React.js, with RESTful endpoints backed by MySQL.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-4s">
+                        <h5>Current</h5>
+                        <h4>GDG On Campus Lead</h4>
+                        <p>Pragati Engineering College. Appointed by college faculty. Responsible for community building,
+                            core team coordination, technical events and workshops, and student engagement.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-6s">
+                        <h5>2025 – Present</h5>
+                        <h4>Coordinator, IoT Club</h4>
+                        <p>Pragati Engineering College. Hands-on workshops on embedded systems and real-time data acquisition.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-8s">
+                        <h5>2024 – Present</h5>
+                        <h4>Coordinator, Greenery Club</h4>
+                        <p>Pragati Engineering College. Sustainability initiatives and plantation drives on campus.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- / END EXPERIENCE & LEADERSHIP DESIGN AREA -->
+
+    <!-- START EDUCATION & ACHIEVEMENTS DESIGN AREA -->
+    <section id="education" class="services-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="section-title section-black-title wow fadeInUp delay-0-2s">
+                        <h2>Education &amp; Achievements</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-2s">
+                        <h5>2024 – 2028</h5>
+                        <h4>B.Tech, Computer Science &amp; Engineering (AI)</h4>
+                        <p>Pragati Engineering College. CGPA 8.4.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-4s">
+                        <h5>2022 – 2024</h5>
+                        <h4>Intermediate (MPC)</h4>
+                        <p>Narayana Junior College. Mathematics, Physics and Chemistry.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-6s">
+                        <h5>2022</h5>
+                        <h4>Secondary School Certificate (SSC)</h4>
+                        <p>Dr. K.K.R’s Gowtham School.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="service-item wow fadeInUp delay-0-8s">
+                        <h5>1st Place</h5>
+                        <h4>TRI-MOBILITY CHALLENGE 2026</h4>
+                        <p>Won first place with the Nexus Care project, among 102 participating teams.
+                            <a href="https://drive.google.com/file/d/1TML_2qUZtCgttZLMIsk3xj8qRFZ_jZcJ/view?usp=drive_link" target="_blank" rel="noopener">View the award proof</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- / END EDUCATION & ACHIEVEMENTS DESIGN AREA -->
+
+
     <!-- START PORTFOLIO DESIGN AREA -->
     <div class="projects-area" id="portfolio">
         <div class="custom-icon">
             <img src="assets/images/custom/work-scribble.svg" alt="custom">
         </div>
         <div class="container-fluid">
-            <div class="row g-4 portfolio-grid">
-                <!-- START SINGLE PORTFOLIO DESIGN AREA -->
-                <div class="col-md-6 col-xl-6 portfolio-item category-1">
-                    <!-- <a href="assets/images/projects/work1.jpg" class="work-popup"> -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <ul class="project-filter text-center wow fadeInUp delay-0-2s" style="margin-bottom: 40px; display: flex; justify-content: center; gap: 20px; list-style: none; padding: 0;">
+                        <li class="current filter-btn" role="button" tabindex="0" aria-pressed="true" data-filter="*" style="cursor: pointer; padding: 5px 15px; border: 1px solid var(--border-color); border-radius: 20px;">All</li>
+                        <li class="filter-btn" role="button" tabindex="0" data-filter=".web" style="cursor: pointer; padding: 5px 15px; border: 1px solid var(--border-color); border-radius: 20px;">Web</li>
+                        <li class="filter-btn" role="button" tabindex="0" data-filter=".iot" style="cursor: pointer; padding: 5px 15px; border: 1px solid var(--border-color); border-radius: 20px;">IoT</li>
+                        <li class="filter-btn" role="button" tabindex="0" data-filter=".ai" style="cursor: pointer; padding: 5px 15px; border: 1px solid var(--border-color); border-radius: 20px;">AI/ML</li>
+                        <li class="filter-btn" role="button" tabindex="0" data-filter=".event" style="cursor: pointer; padding: 5px 15px; border: 1px solid var(--border-color); border-radius: 20px;">Events</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row g-4 portfolio-grid project-masonry-active">
+                <div class="grid-sizer col-md-6 col-xl-4" style="height: 0; padding: 0; margin: 0; visibility: hidden;"></div>
+                <!-- Restored from the published version -->
+                <div class="col-md-6 col-xl-4 portfolio-item item web ai">
                     <div class="portfolio-box">
-                        <!-- Image -->
-                        <img src="assets/images/projects/work1.jpg" alt="" data-rjs="2">
-                        <!-- Category -->
-                        <span class="portfolio-category">Telemedicine Platform</span>
-                        <!-- Caption -->
+                        <img src="assets/images/projects/nexus-care-clean.png" alt="Nexus Care home page">
+                        <span class="portfolio-category">Healthcare Platform</span>
                         <div class="portfolio-caption">
-                            <h1>Nexus Care</h1>
+                            <h3>Nexus Care</h3>
                         </div>
                     </div>
-                    <!-- </a> -->
                 </div>
-                <!-- // END SINGLE PORTFOLIO DESIGN AREA -->
-                <!-- START SINGLE PORTFOLIO DESIGN AREA -->
-                <div class="col-md-6 col-xl-6 portfolio-item category-2">
-                    <!-- <a href="single-project.html"> -->
+                <div class="col-md-6 col-xl-4 portfolio-item item iot web">
                     <div class="portfolio-box">
-                        <!-- Image -->
-                        <img src="assets/images/projects/work2.jpg" alt="" data-rjs="2">
-                        <!-- Category -->
+                        <img src="assets/images/projects/smart-dustbin-clean.png" alt="Smart Dustbin web app">
                         <span class="portfolio-category">IoT Gamification</span>
-                        <!-- Caption -->
                         <div class="portfolio-caption">
-                            <h1>Smart Dustbin</h1>
+                            <h3>Smart Dustbin</h3>
                         </div>
                     </div>
-                    <!-- </a> -->
                 </div>
-                <!-- // END SINGLE PORTFOLIO DESIGN AREA -->
-                <!-- START SINGLE PORTFOLIO DESIGN AREA -->
-                <div class="col-md-6 col-xl-4 portfolio-item category-2">
-                    <!-- <a href="https://www.youtube.com/watch?v=qZEPs3vmYB4" class="popup-youtube"> -->
+                <div class="col-md-6 col-xl-4 portfolio-item item iot">
                     <div class="portfolio-box">
-                        <!-- Image -->
-                        <img src="assets/images/projects/work3.jpg" alt="" data-rjs="2">
-                        <!-- Category -->
-                        <span class="portfolio-category">AI-Powered Study Monitoring Assistant</span>
-                        <!-- Caption -->
-                        <div class="portfolio-caption">
-                            <h1>JIMMY</h1>
-                        </div>
-                    </div>
-                    <!-- </a> -->
-                </div>
-                <!-- // END SINGLE PORTFOLIO DESIGN AREA -->
-                <!-- START SINGLE PORTFOLIO DESIGN AREA -->
-                <div class="col-md-6 col-xl-4 portfolio-item category-1">
-                    <!-- <a href="assets/images/projects/work4.jpg" class="work-popup"> -->
-                    <div class="portfolio-box">
-                        <!-- Image -->
-                        <img src="assets/images/projects/work4.jpg" alt="" data-rjs="2">
-                        <!-- Category -->
+                        <img src="assets/images/projects/smart-drip-irrigation.jpg" alt="Smart drip irrigation system: a phone app showing soil moisture, with sensors and drip lines in a garden bed">
+                        
                         <span class="portfolio-category">Embedded IoT</span>
-                        <!-- Caption -->
                         <div class="portfolio-caption">
-                            <h1>Smart Drip Irrigation</h1>
+                            <h3>Smart Drip Irrigation</h3>
                         </div>
                     </div>
-                    <!-- </a> -->
                 </div>
-                <!-- // END SINGLE PORTFOLIO DESIGN AREA -->
-                <!-- START SINGLE PORTFOLIO DESIGN AREA -->
-                <div class="col-md-6 col-xl-4 portfolio-item category-2">
-                    <!-- <a href="assets/images/projects/work5.jpg" class="work-popup"> -->
+                <div class="col-md-12 col-xl-8 portfolio-item item event hero-event">
                     <div class="portfolio-box">
-                        <!-- Image -->
-                        <img src="assets/images/projects/work5.jpg" alt="" data-rjs="2">
-                        <!-- Category -->
-                        <span class="portfolio-category">Remote</span>
-                        <!-- Caption -->
-                        <div class="portfolio-caption">
-                            <h1>Full-Stack Intern at AICTE</h1>
-                        </div>
-                    </div>
-                    <!-- </a> -->
-                </div>
-                <!-- // END SINGLE PORTFOLIO DESIGN AREA -->
-                <div class="col-md-6 col-xl-6 portfolio-item category-1">
-                    <div class="portfolio-box">
-                        <img src="assets/images/projects/Hackathon.jpeg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/Hackathon.jpeg" alt="Team receiving first place, Tri-Mobility Challenge 2026" data-rjs="2">
                         <span class="portfolio-category">PRAGATI ENGINEERING COLLEGE</span>
                         <div class="portfolio-caption">
-                            <h1>1ST PRIZE IN NSRIT HACKATHON</h1>
+                            <h3>1ST PLACE, TRI-MOBILITY CHALLENGE 2026</h3>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-xl-6 portfolio-item category-1">
+                <div class="col-md-6 col-xl-4 portfolio-item item event">
                     <div class="portfolio-box">
-                        <img src="assets/images/projects/IMG20250822174629.jpg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/IMG20250822174629.jpg" alt="Ideathon at NIT Tadepalligudem" data-rjs="2">
                         <span class="portfolio-category">NIT TADEPALLIGUDEM</span>
                         <div class="portfolio-caption">
-                            <h1>IDEATHON</h1>
+                            <h3>IDEATHON</h3>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-xl-4 portfolio-item category-1">
+                <div class="col-md-6 col-xl-4 portfolio-item item event">
                     <div class="portfolio-box">
-                        <img src="assets/images/projects/IMG-20250823-WA0104.jpg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/IMG-20250823-WA0104.jpg" alt="National level 24-hour hackathon at NIT Tadepalligudem" data-rjs="2">
                         <span class="portfolio-category">NIT TADEPALLIGUDEM</span>
                         <div class="portfolio-caption">
-                            <h1>NATIONAL LEVEL 24-HR HACKATHON</h1>
+                            <h3>NATIONAL LEVEL 24-HR HACKATHON</h3>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-xl-4 portfolio-item category-1">
+                <div class="col-md-6 col-xl-4 portfolio-item item event">
                     <div class="portfolio-box">
-                        <img src="assets/images/projects/IMG-20260208-WA0079.jpg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/IMG-20260208-WA0079.jpg" alt="Team at the BVC Hackathon, Odalarevu" data-rjs="2">
                         <span class="portfolio-category">BVC ODALREVU</span>
                         <div class="portfolio-caption">
-                            <h1>BVC Hackathon</h1>
+                            <h3>BVC Hackathon</h3>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-xl-4 portfolio-item category-1">
+                <div class="col-md-6 col-xl-4 portfolio-item item event">
                     <div class="portfolio-box">
-                        <img src="assets/images/projects/IMG_20260208_132932.jpg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/IMG_20260208_132932.jpg" alt="Team photo at a college event" data-rjs="2">
                         <span class="portfolio-category">Event</span>
                         <div class="portfolio-caption">
-                            <h1>Achievement</h1>
+                            <h3>Achievement</h3>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-xl-4 portfolio-item category-1">
+                <div class="col-md-6 col-xl-4 portfolio-item item event">
                     <div class="portfolio-box">
-                        <img src="assets/images/projects/IMG_20260311_181706.jpg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/IMG_20260311_181706.jpg" alt="Team Titans group photo" data-rjs="2">
                         <span class="portfolio-category">Event</span>
                         <div class="portfolio-caption">
-                            <h1>TEAM TITANS</h1>
+                            <h3>TEAM TITANS</h3>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-xl-4 portfolio-item category-1">
+                <div class="col-md-6 col-xl-4 portfolio-item item event">
                     <div class="portfolio-box">
-                        <img src="assets/images/projects/acd5803e-f694-435d-b3ab-af0d693020b3.jpg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/acd5803e-f694-435d-b3ab-af0d693020b3.jpg" alt="Project demonstration at a college event" data-rjs="2">
                         <span class="portfolio-category">Event</span>
                         <div class="portfolio-caption">
-                            <h1>Achievement</h1>
+                            <h3>Achievement</h3>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-xl-4 portfolio-item category-1">
+                <div class="col-md-6 col-xl-4 portfolio-item item event">
                     <div class="portfolio-box">
-                        <img src="assets/images/projects/2cfb068e-b1ea-4715-8c81-1dff1ed451e4.jpg" alt="" data-rjs="2">
+                        <img src="assets/images/projects/2cfb068e-b1ea-4715-8c81-1dff1ed451e4.jpg" alt="Presenting at DevPitch" data-rjs="2">
                         <span class="portfolio-category">Event</span>
                         <div class="portfolio-caption">
-                            <h1>DEVPITCH</h1>
+                            <h3>DEVPITCH</h3>
                         </div>
                     </div>
                 </div>
@@ -464,78 +548,55 @@
         </div>
     </div>
     <!-- // END PORTFOLIO DESIGN AREA -->
-    <!-- START TESTIMONIALS DESIGN AREA -->
-    <section class="testimonials-area">
-        <div class="custom-icon">
-            <img src="assets/images/custom/work-scribble.svg" alt="custom">
-        </div>
+    <!-- CERTIFICATIONS: section ready. Add verified certificates here (title, issuer, date, credential link)
+         when available. Earlier credentials are omitted until proof is provided. -->
+
+    <!-- START CODING PROFILES DESIGN AREA -->
+    <section id="profiles" class="testimonials-area">
         <div class="container">
             <div class="row">
                 <div class="col-xl-12 col-lg-12">
                     <div class="section-title section-black-title wow fadeInUp delay-0-2s">
-                        <h2>Certifications</h2>
+                        <h2>Coding Profiles</h2>
                     </div>
                 </div>
             </div>
             <div class="row">
-                <div class="col-lg-6 col-md-6">
-                    <!-- START SINGLE TESTIMONIALS DESIGN AREA -->
+                <div class="col-lg-4 col-md-6">
                     <div class="testimonial-item wow fadeInUp delay-0-2s">
-                        <div class="author">
-                            <img src="assets/images/testimonials/oracle-logo.svg" alt="Oracle Logo" />
-                        </div>
-                        <div class="text">
-                            Earned the Oracle Cloud Infrastructure Generative AI Professional certification,
-                            demonstrating expertise in AI solutions and cloud deployment.
-                        </div>
+                        <div class="text">Open-source and personal projects, including the Nexus Care, Smart Dustbin and Smart-Mini-CRM repositories.</div>
                         <div class="testi-des">
-                            <h5>OCI Gen AI Professional</h5>
-                            <span>Oracle Corporation</span>
+                            <h5>GitHub</h5>
+                            <span><a href="https://github.com/MouryaKotha" target="_blank" rel="noopener">github.com/MouryaKotha</a></span>
                         </div>
                     </div>
-                    <!-- / END SINGLE TESTIMONIALS DESIGN AREA -->
-                </div>
-                <div class="col-lg-6 col-md-6">
-                    <!-- START SINGLE TESTIMONIALS DESIGN AREA -->
-                    <div class="testimonial-item wow fadeInUp delay-0-4s">
-                        <div class="author">
-                            <img src="assets/images/testimonials/aws-logo.svg" alt="AWS Logo" />
-                        </div>
-                        <div class="text">
-                            Successfully completed the AWS Solutions Architecture Job Simulation, gaining practical
-                            skills in designing scalable cloud architectures.
-                        </div>
-                        <div class="testi-des">
-                            <h5>AWS Solutions Architecture</h5>
-                            <span>AWS via Forage</span>
-                        </div>
-                    </div>
-                    <!-- / END SINGLE TESTIMONIALS DESIGN AREA -->
                 </div>
                 <div class="col-lg-4 col-md-6">
-                    <!-- START SINGLE TESTIMONIALS DESIGN AREA -->
-                    <div class="testimonial-item wow fadeInUp delay-0-6s">
-                        <div class="author">
-                            <img src="assets/images/testimonials/author3.jpg" alt="Author" />
-                        </div>
-                        <div class="text">
-                            Certified as an Aviatrix Certified Engineer (ACE) - Associate, specializing in multi-cloud
-                            networking and security.
-                        </div>
+                    <div class="testimonial-item wow fadeInUp delay-0-4s">
+                        <div class="text">Data structures and algorithms practice, primarily in Java.</div>
                         <div class="testi-des">
-                            <h5>ACE - Associate</h5>
-                            <span>Aviatrix</span>
+                            <h5>LeetCode</h5>
+                            <span><a href="https://leetcode.com/u/mourya_kotha/" target="_blank" rel="noopener">leetcode.com/u/mourya_kotha</a></span>
                         </div>
                     </div>
-                    <!-- / END SINGLE TESTIMONIALS DESIGN AREA -->
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-item wow fadeInUp delay-0-6s">
+                        <div class="text">Professional profile, experience and recent achievements.</div>
+                        <div class="testi-des">
+                            <h5>LinkedIn</h5>
+                            <span><a href="https://www.linkedin.com/in/sri-venkata-mallik-sri-mourya-kotha-088739313/" target="_blank" rel="noopener">linkedin.com/in/sri-venkata-mallik-sri-mourya-kotha-088739313</a></span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- / END TESTIMONIALS DESIGN AREA -->
+    <!-- / END CODING PROFILES DESIGN AREA -->
 
-    <!-- START VLOG DESIGN AREA -->
-    <section class="blog-area">
+
+    <!-- START PROJECTS DESIGN AREA -->
+    <section id="projects" class="blog-area">
         <div class="container">
             <div class="row">
                 <div class="col-xl-12 col-lg-12">
@@ -544,88 +605,75 @@
                     </div>
                 </div>
             </div>
-            <!-- START SINGLE VLOG DESIGN AREA -->
+            <!-- PROJECT CARD -->
             <div class="row blog-post-box align-items-center">
-                <div class="col-lg-6">
-                    <div class="blog-post-img">
-                        <!-- <a href="#"> -->
-                        <img src="assets/images/blog/blog1.jpg" alt="">
-                        <!-- </a> -->
-                        <div class="blog-post-category">
-                            <a href="#">Web Application</a>
-                        </div>
-                    </div>
-                </div>
+                <div class="col-lg-6"><div class="blog-post-img"><img class="crop-top" src="assets/images/projects/nexus-care-clean.png" alt="Nexus Care home page"><div class="blog-post-category"><span>Individual project</span></div></div></div>
                 <div class="col-lg-6">
                     <div class="blog-post-caption">
-                        <h3>MERN, Tailwind, WebSockets, Gemini API</h3>
-                        <h2><a class="link-decoration" href="https://mouryakotha.github.io/Nexus-Care-/">Nexus Care</a>
-                        </h2>
-                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                            <a class="theme-btn theme-btn-two"
-                                href="https://github.com/MouryaKotha/Nexus-Care-.git">GITHUB<i
-                                    class="ri-github-line"></i></a>
-                            <a class="theme-btn theme-btn-two" href="https://mouryakotha.github.io/Nexus-Care-/">LIVE<i
-                                    class="ri-arrow-right-line"></i></a>
-                        </div>
+                        <h3>Node.js · Express 5 · MongoDB · JWT · Gemini API</h3>
+                        <h2>Nexus Care: Healthcare Platform</h2>
+                        
+                        <ul class="project-points"><li><strong>Problem:</strong> patient care tools (symptom checks, appointments, medication reminders, records) are usually separate.</li><li><strong>Solution:</strong> one platform with an AI symptom checker, AI mentor, medical-text simplifier, appointment and consultation requests, pharmacy, blood-donor network, health vault, family access control and reminders.</li><li><strong>My contribution:</strong> designed and built the full application individually.</li><li><strong>Decisions:</strong> Gemini is called from the server so the API key never reaches the browser; family members are checked by role (familyRBAC); public registration cannot create admin accounts.</li><li><strong>Current limits:</strong> consultation booking records requests only; no video link is generated and SMS escalation is logged, not sent.</li><li><strong>Outcomes:</strong> none measured yet.</li></ul>
+                        <div class="project-buttons"><a class="theme-btn theme-btn-two" href="https://github.com/MouryaKotha/Nexus__Care" target="_blank" rel="noopener">GITHUB</a> </div>
                     </div>
                 </div>
             </div>
-            <!-- START SINGLE VLOG DESIGN AREA -->
-            <!-- START SINGLE VLOG DESIGN AREA -->
+            <!-- PROJECT CARD -->
             <div class="row blog-post-box align-items-center">
-                <div class="col-lg-6">
-                    <div class="blog-post-img">
-
-                        <img src="assets/images/blog-smartbin/image1.png" alt="Smart Dustbin">
-
-                        <div class="blog-post-category">
-                            <a href="#">IoT & Hardware</a>
-                        </div>
-                    </div>
-                </div>
+                <div class="col-lg-6"><div class="blog-post-img"><img class="crop-top" src="assets/images/projects/smart-dustbin-clean.png" alt="Prithvi smart dustbin web application"><div class="blog-post-category"><span>Individual project</span></div></div></div>
                 <div class="col-lg-6">
                     <div class="blog-post-caption">
-                        <h3>ESP32, Node.js, React, MongoDB</h3>
-                        <h2><a class="link-decoration" href="https://mouryakotha.github.io/prithvi-smart-bin/">Smart
-                                Dustbin</a></h2>
-                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                            <a class="theme-btn theme-btn-two"
-                                href="https://github.com/MouryaKotha/prithvi-smart-bin.git">GITHUB<i
-                                    class="ri-github-line"></i></a>
-                            <a class="theme-btn theme-btn-two"
-                                href="https://mouryakotha.github.io/prithvi-smart-bin/">LIVE<i
-                                    class="ri-arrow-right-line"></i></a>
-                        </div>
+                        <h3>Node.js · Express 5 · MongoDB · Socket.IO · Nodemailer · Gemini API</h3>
+                        <h2>Smart Dustbin (Prithvi): Eco-Points Platform</h2>
+                        
+                        <ul class="project-points"><li><strong>Problem:</strong> recycling needs incentives and local guidance to become a habit.</li><li><strong>Solution:</strong> a web platform for recording disposals, earning eco-points, redeeming rewards, viewing a live leaderboard and reading recycling tips.</li><li><strong>Features in the code:</strong> OTP email verification, points and redemption endpoints, Socket.IO leaderboard updates, Gemini-generated tips.</li><li><strong>Hardware:</strong> the ESP32 sensor node is not included in this repository.</li><li><strong>My contribution:</strong> designed and built the application individually.</li><li><strong>Outcomes:</strong> none measured yet.</li></ul>
+                        <div class="project-buttons"><a class="theme-btn theme-btn-two" href="https://github.com/MouryaKotha/prithvi-smart-bin" target="_blank" rel="noopener">GITHUB</a> <a class="theme-btn theme-btn-two" href="https://mouryakotha.github.io/prithvi-smart-bin/" target="_blank" rel="noopener">LIVE DEMO</a> </div>
                     </div>
                 </div>
             </div>
-            <!-- START SINGLE VLOG DESIGN AREA -->
-            <!-- START SINGLE VLOG DESIGN AREA -->
+            <!-- PROJECT CARD -->
             <div class="row blog-post-box align-items-center">
-                <div class="col-lg-6">
-                    <div class="blog-post-img">
-
-                        <img src="assets/images/blog-jimmy/image1.png" alt="Jimmy / APEX">
-
-                        <div class="blog-post-category">
-                            <a href="#">AI/ML App</a>
-                        </div>
-                    </div>
-                </div>
+                <div class="col-lg-6"><div class="blog-post-img"><img class="crop-top" src="assets/images/projects/smart-drip-irrigation.jpg" alt="Illustrative image of a smart drip irrigation system with a phone monitoring app"><div class="blog-post-category"><span>Embedded IoT</span></div></div></div>
                 <div class="col-lg-6">
                     <div class="blog-post-caption">
-                        <h3>React, Node.js, OpenAI API, D3.js</h3>
-                        <h2><a class="link-decoration" href="#">JIMMY</a></h2>
-                        <a class="theme-btn theme-btn-two" href="https://github.com/">GITHUB<i
-                                class="ri-arrow-right-line"></i></a>
+                        <h3>ESP32 · Soil-moisture sensor · DHT11</h3>
+                        <h2>Smart Drip Irrigation</h2>
+                        <p class="project-note">The image above is illustrative, not a photograph of a deployed system.</p>
+                        <ul class="project-points"><li><strong>Problem:</strong> manual watering wastes water and labour.</li><li><strong>Solution:</strong> an ESP32-based irrigation controller that reads soil-moisture and DHT11 sensors, with a web and mobile monitoring interface.</li><li><strong>My contribution:</strong> designed and built the system individually.</li><li><strong>Repository:</strong> not public yet.</li><li><strong>Outcomes:</strong> deployment results to be added once verified.</li></ul>
+                        <div class="project-buttons"></div>
                     </div>
                 </div>
             </div>
-            <!-- START SINGLE VLOG DESIGN AREA -->
+            <!-- PROJECT CARD -->
+            <div class="row blog-post-box align-items-center">
+                
+                <div class="col-lg-12">
+                    <div class="blog-post-caption">
+                        <h3>Java · Node.js · Express · MongoDB · React · Socket.IO · JWT · Recharts</h3>
+                        <h2>Smart-Mini-CRM: Sales Lead Distribution</h2>
+                        
+                        <ul class="project-points"><li><strong>Problem:</strong> sales leads need fair, fast assignment and clear visibility for managers.</li><li><strong>Solution:</strong> a role-based CRM where administrators import leads from CSV and agents work their assigned leads. Assignment uses round-robin, workload-based and priority routing; notifications use Socket.IO; dashboards use Recharts.</li><li><strong>Security:</strong> admin-only routes are enforced on the server; public registration always creates a sales agent.</li><li><strong>My contribution:</strong> designed and built the application individually.</li><li><strong>Outcomes:</strong> none measured yet.</li></ul>
+                        <div class="project-buttons"><a class="theme-btn theme-btn-two" href="https://github.com/MouryaKotha/Smart-Mini-CRM" target="_blank" rel="noopener">GITHUB</a> </div>
+                    </div>
+                </div>
+            </div>
+            <!-- PROJECT CARD -->
+            <div class="row blog-post-box align-items-center">
+                
+                <div class="col-lg-12">
+                    <div class="blog-post-caption">
+                        <h3>To be confirmed</h3>
+                        <h2>Guardian AI</h2>
+                        
+                        <ul class="project-points"><li><strong>Status:</strong> under development. Details, technologies and repository link will be added when available.</li></ul>
+                        <div class="project-buttons"></div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
-    <!-- / END VLOG DESIGN AREA -->
+    <!-- / END PROJECTS DESIGN AREA -->
+
     <!-- START CONTACT DESIGN AREA -->
     <section id="contact" class="contact-area">
         <div class="container">
@@ -649,21 +697,12 @@
                         </div>
                         <!-- / END CONTACT SINGLEDESIGN AREA -->
                         <!-- START CONTACT SINGLEDESIGN AREA -->
-                        <div class="single-contact wow fadeInUp" data-wow-delay=".4s">
-                            <span class="circle-btn">
-                                <i class="ri-headphone-line"></i>
-                            </span>
-                            <h2>Call me:</h2>
-                            <p>+91-82475-94261</p>
-                        </div>
-                        <!-- / END CONTACT SINGLEDESIGN AREA -->
-                        <!-- START CONTACT SINGLEDESIGN AREA -->
                         <div class="single-contact wow fadeInUp" data-wow-delay=".6s">
                             <span class="circle-btn">
                                 <i class="ri-mail-line"></i>
                             </span>
                             <h2>Email me:</h2>
-                            <p>mouryakotha@gmail.com</p>
+                            <p><a href="mailto:mouryakotha@gmail.com">mouryakotha@gmail.com</a></p>
                         </div>
                         <!-- / END CONTACT SINGLEDESIGN AREA -->
                         <!-- START CONTACT SINGLEDESIGN AREA -->
@@ -689,7 +728,7 @@
                                 <div class="col-md-6">
                                     <div class="form-group">
                                         <label for="name">Full Name</label>
-                                        <input type="text" id="name" class="form-control" value=""
+                                        <input type="text" id="name" name="name" autocomplete="name" class="form-control" value=""
                                             placeholder="Mourya Kotha" required=""
                                             data-error="Please enter your Name" />
                                         <label for="name" class="for-icon"><i class="far fa-user"></i></label>
@@ -699,7 +738,7 @@
                                 <div class="col-md-6">
                                     <div class="form-group">
                                         <label for="email">Email Address</label>
-                                        <input type="email" id="email" class="form-control" value=""
+                                        <input type="email" id="email" name="email" autocomplete="email" class="form-control" value=""
                                             placeholder="mouryakotha@gmail.com" required=""
                                             data-error="Please enter your Email" />
                                         <label for="email" class="for-icon"><i class="far fa-envelope"></i></label>
@@ -708,11 +747,11 @@
                                 </div>
                                 <div class="col-md-12">
                                     <div class="form-group">
-                                        <label for="name">Subject</label>
-                                        <input type="text" id="subject" class="form-control" value=""
+                                        <label for="subject">Subject</label>
+                                        <input type="text" id="subject" name="subject" class="form-control" value=""
                                             placeholder="Your Subject" required=""
                                             data-error="Please enter your Name" />
-                                        <label for="name" class="for-icon"><i class="far fa-user"></i></label>
+                                        <label for="subject" class="for-icon"><i class="far fa-user"></i></label>
                                         <div class="help-block with-errors"></div>
                                     </div>
                                 </div>
@@ -734,9 +773,9 @@
                                     </div>
                                 </div>
                                 <div class="col-md-12 text-center">
-                                    <p class="input-success">We have received your mail, We will get back to you soon!
+                                    <p class="input-success" role="status">Thank you. Your message has been sent.
                                     </p>
-                                    <p class="input-error">Sorry, Message could not send! Please try again.</p>
+                                    <p class="input-error" role="alert">Sorry, your message could not be sent. Please email mouryakotha@gmail.com.</p>
                                 </div>
                             </div>
                         </form>
@@ -753,13 +792,13 @@
                 <div class="col-lg-12">
                     <div class="footer-top">
                         <p> Wanna work together?</p>
-                        <h2><a href="mailto:hello@websitename.com">Hire ME!</a></h2>
+                        <h2><a href="mailto:mouryakotha@gmail.com">Hire ME!</a></h2>
                     </div>
                 </div>
             </div>
             <div class="row">
                 <div class="col-lg-6 col-sm-6">
-                    <!-- <p class="copy-right-text">&copy; All Rights Reserved to Mourya Kotha @COPYRIGHT 2025</p> -->
+                    <p class="copy-right-text">&copy; 2026 Mourya Kotha. All Rights Reserved.</p>
                 </div>
             </div>
         </div>

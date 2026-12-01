@@ -824,9 +824,11 @@ html {
 }
 
 .main-header .header-upper {
-    z-index: 5;
+    z-index: 999;
     width: 100%;
     position: fixed;
+    top: 0;
+    left: 0;
     -webkit-transition: all 500ms ease;
     transition: all 500ms ease;
 }
@@ -3496,4 +3498,75 @@ ul.blog_pagination li a:hover {
         -webkit-transform: translate(calc(-50% - 0.5rem));
         transform: translate(calc(-50% - 0.5rem));
     }
+}
+
+/* Professional Grid Image Sizes */
+.portfolio-box {
+    width: 100%;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    position: relative;
+    border-radius: 12px;
+}
+.portfolio-box img {
+    width: 100%;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+/* Feature specific size for the 1st Prize Hackathon image */
+.hero-event .portfolio-box {
+    aspect-ratio: 8/3; /* Exact double width proportion for 8-column vs 4-column */
+}
+
+/* ---------- Project cards ---------- */
+.project-points { list-style: disc; padding-left: 20px; margin: 14px 0 18px; color: var(--primary-color); font-size: 15px; line-height: 1.7; }
+.project-points li { margin-bottom: 6px; }
+.project-points strong { color: var(--primary-color); }
+.project-buttons { display: flex; gap: 10px; flex-wrap: wrap; }
+.project-note { font-size: 13px; opacity: .75; margin: 6px 0 0; }
+
+/* ---------- Portfolio upgrade: Phase 2 fixes ---------- */
+.logo h2 { color: var(--main-color); white-space: nowrap; }
+
+.main-hero-area { overflow-x: clip; }
+.main-hero-area [class*="col-"], .header-upper [class*="col-"] { min-width: 0; }
+.hero-image img { width: min(400px, 80vw); max-width: 100%; }
+
+.sticky-socials { position: fixed; left: 16px; top: 50%; transform: translateY(-50%); z-index: 90; }
+.sticky-socials a {
+    display: flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; margin: 6px 0; border-radius: 50%;
+    background: var(--primary-color); border: 1px solid rgba(119, 119, 125, .4);
+}
+/* Floating social column overlapped project cards; the same links are in the Contact section. */
+.sticky-socials { display: none; }
+
+.skill-icon { font-size: 55px; line-height: 1; color: var(--main-color); }
+.cert-icon { font-size: 56px; line-height: 1; color: var(--primary-color); }
+.text-tile { background: #1b1b1b; }
+.text-tile .portfolio-caption,
+.portfolio-box:focus-within .portfolio-caption { visibility: visible; opacity: 1; margin-bottom: 0; }
+.project-filter { flex-wrap: wrap; }
+.project-filter li.current { background: var(--primary-color); color: var(--main-color); }
+.blog-post-category span { color: var(--primary-color); font-size: 12px; }
+.blog-post-img img.crop-top { width: 100%; aspect-ratio: 5 / 2; object-fit: cover; object-position: top; }
+
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px solid #4c8dff; outline-offset: 3px; }
+
+@media (hover: none) {
+    .portfolio-box .portfolio-caption { visibility: visible; opacity: 1; margin-bottom: 0; }
+    .portfolio-box:after { opacity: 1; background-image: linear-gradient(to top, rgba(0, 0, 0, .75), transparent 70%); }
+}
+
+/* Bootstrap rows extend 15px past the container; keep the container gutter at least 15px so nothing overflows */
+@media (max-width: 767px) {
+    body .container, body .container-fluid { padding-left: 16px; padding-right: 16px; }
+}
+
+/* Fixed header covers the top of anchored sections; keep section titles visible after a nav click */
+section[id], div[id] { scroll-margin-top: 110px; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *:before, *:after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
