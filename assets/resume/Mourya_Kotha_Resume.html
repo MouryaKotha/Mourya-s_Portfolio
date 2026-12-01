@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mourya Kotha - Resume</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Resume of Mourya Kotha, Computer Science (AI) undergraduate and GDG On Campus Lead.">
+<style>
+  @page { size: A4; margin: 9mm 11mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, Helvetica, sans-serif; color: #111; font-size: 8.9pt; line-height: 1.3; margin: 0; background: #fff; }
+  a { color: #0a4fa8; text-decoration: none; }
+  header { border-bottom: 2px solid #111; padding-bottom: 6px; margin-bottom: 8px; }
+  h1 { font-size: 17pt; margin: 0; letter-spacing: .3px; }
+  .headline { font-size: 10.4pt; margin: 2px 0 4px; font-weight: 600; }
+  .contact { font-size: 9pt; }
+  .contact span { margin-right: 12px; white-space: nowrap; }
+  h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: .8px; border-bottom: 1px solid #999; padding-bottom: 2px; margin: 7px 0 3px; }
+  .item { margin-bottom: 3px; }
+  .row { display: flex; justify-content: space-between; gap: 10px; }
+  .title { font-weight: 700; }
+  .meta { color: #444; font-size: 9pt; }
+  ul { margin: 2px 0 0 16px; padding: 0; }
+  li { margin: 1px 0; }
+  .skills td { vertical-align: top; padding: 1px 8px 1px 0; }
+  .skills td:first-child { font-weight: 700; white-space: nowrap; width: 1%; }
+  .status { font-style: italic; color: #444; }
+  footer { margin-top: 8px; font-size: 8.5pt; color: #444; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mourya Kotha</h1>
+  <div class="headline">Computer Science (AI) Undergraduate | GDG On Campus Lead | Java Developer | Aspiring Software Development Engineer</div>
+  <div class="contact">
+    <span><a href="mailto:mouryakotha@gmail.com">mouryakotha@gmail.com</a></span>
+    <span><a href="https://www.linkedin.com/in/sri-venkata-mallik-sri-mourya-kotha-088739313/">LinkedIn</a></span>
+    <span><a href="https://github.com/MouryaKotha">GitHub</a></span>
+    <span><a href="https://leetcode.com/u/mourya_kotha/">LeetCode</a></span>
+    <span><a href="https://mourya-s-portfolio.vercel.app/">Portfolio</a></span>
+  </div>
+</header>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="row"><span class="title">B.Tech, Computer Science &amp; Engineering (AI)</span><span class="meta">2024 – 2028</span></div>
+  <div class="meta">Pragati Engineering College · CGPA 8.4</div>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Intermediate (MPC)</span><span class="meta">2022 – 2024</span></div>
+  <div class="meta">Narayana Junior College</div>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Secondary School Certificate (SSC)</span><span class="meta">2022</span></div>
+  <div class="meta">Dr. K.K.R’s Gowtham School</div>
+</div>
+
+<h2>Technical Skills</h2>
+<table class="skills">
+  <tr><td>Languages</td><td><strong>Java (strong)</strong>, Python, JavaScript (ES6+), C, C++, SQL, HTML5, CSS3</td></tr>
+  <tr><td>Backend</td><td>Java, <strong>Spring Boot (basic)</strong>, Node.js, Express.js, REST APIs, JWT authentication, Socket.IO</td></tr>
+  <tr><td>Frontend</td><td>React.js, Tailwind CSS, responsive design</td></tr>
+  <tr><td>Databases</td><td>MongoDB (Mongoose), MySQL</td></tr>
+  <tr><td>AI &amp; IoT</td><td>Gemini API, LLM prompt design, ESP32, soil-moisture and DHT11 sensors</td></tr>
+  <tr><td>Tools &amp; Core CS</td><td>Git, GitHub, Postman, VS Code, Vercel · Data structures &amp; algorithms, object-oriented programming</td></tr>
+</table>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><span class="title">Nexus Care: Healthcare Platform</span><span class="meta">Individual project · <a href="https://github.com/MouryaKotha/Nexus__Care">GitHub</a></span></div>
+  <div class="meta">Node.js, Express 5, MongoDB, JWT, Gemini API</div>
+  <ul>
+    <li>Built a healthcare platform with an AI symptom checker, AI mentor, medical-text simplifier, appointment and consultation requests, pharmacy, blood-donor network, health vault, family access control and reminders.</li>
+    <li>Called the Gemini API from the server so the API key stays out of the browser; family members are checked by role; public registration cannot create admin accounts.</li>
+    <li>Current limits: consultation requests are recorded but no video link is generated, and SMS escalation is logged rather than sent.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Smart Dustbin (Prithvi): Eco-Points Platform</span><span class="meta">Individual project · <a href="https://github.com/MouryaKotha/prithvi-smart-bin">GitHub</a></span></div>
+  <div class="meta">Node.js, Express 5, MongoDB, Socket.IO, Nodemailer, Gemini API</div>
+  <ul>
+    <li>Built a web platform for recording waste disposals, earning eco-points and redeeming rewards, with a live leaderboard (Socket.IO), OTP email verification and AI-generated recycling tips.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Smart Drip Irrigation</span><span class="meta">Individual project · Embedded IoT</span></div>
+  <div class="meta">ESP32, soil-moisture sensor, DHT11</div>
+  <ul>
+    <li>Designed an ESP32-based irrigation controller that reads soil-moisture and DHT11 sensors, with a web and mobile monitoring interface. Repository not public yet.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Smart-Mini-CRM: Sales Lead Distribution</span><span class="meta">Individual project · <a href="https://github.com/MouryaKotha/Smart-Mini-CRM">GitHub</a></span></div>
+  <div class="meta">React, Node.js, Express, MongoDB, Socket.IO, JWT, Recharts</div>
+  <ul>
+    <li>Built a role-based CRM: administrators import leads from CSV; leads are assigned by round-robin, workload or priority rules; admin-only routes are enforced on the server.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Guardian AI</span><span class="meta">Individual project · Ongoing</span></div>
+  <div class="status">Under development. Details will be added when available.</div>
+</div>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="row"><span class="title">Full-Stack Developer Intern</span><span class="meta">Feb 2025 – Mar 2025</span></div>
+  <div class="meta">AICTE · EduSkills Foundation · Virtual internship / job simulation</div>
+  <ul>
+    <li>Built full-stack modules using Spring Boot REST APIs and React.js, with RESTful endpoints backed by MySQL.</li>
+  </ul>
+</div>
+
+<h2>Leadership</h2>
+<div class="item">
+  <div class="row"><span class="title">GDG On Campus Lead</span><span class="meta">Current</span></div>
+  <div class="meta">Pragati Engineering College · Appointed by college faculty</div>
+  <ul>
+    <li>Responsible for community building, core team coordination, technical events and workshops, and student engagement.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Coordinator, IoT Club</span><span class="meta">2025 – Present</span></div>
+  <div class="meta">Pragati Engineering College · Hands-on workshops on embedded systems and real-time data acquisition.</div>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Coordinator, Greenery Club</span><span class="meta">2024 – Present</span></div>
+  <div class="meta">Pragati Engineering College · Sustainability initiatives and plantation drives on campus.</div>
+</div>
+
+<h2>Achievements</h2>
+<div class="item">
+  <div class="row"><span class="title">1st Place, TRI-MOBILITY CHALLENGE 2026</span><span class="meta">Project: Nexus Care</span></div>
+  <div class="meta">Won among 102 participating teams · <a href="https://drive.google.com/file/d/1TML_2qUZtCgttZLMIsk3xj8qRFZ_jZcJ/view?usp=drive_link">Award proof</a></div>
+</div>
+
+
+</body>
+</html>
